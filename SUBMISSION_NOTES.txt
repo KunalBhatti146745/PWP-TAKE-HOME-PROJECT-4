@@ -1,0 +1,9 @@
+Suggested GitHub repository contents:
+- time_capsule.py
+- capsules.json
+- README.md
+- 01_menu_and_create.png
+- 02_locked_capsule.png
+- 03_capsule_list.png
+
+The PNG files are illustrative terminal-output captures based on the sample scenario in the assignment (today = 01-12-2026); they are not screenshots from a live run on your computer. Run the program and capture your own terminal screenshots if your instructor requires actual execution screenshots.
